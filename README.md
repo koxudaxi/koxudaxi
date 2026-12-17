@@ -12,7 +12,7 @@ Contact: [koxudaxi.dev](https://koxudaxi.dev) · [koxudaxi@gmail.com](mailto:kox
 
 ## 🔭 Currently Building
 - [`heki`](https://github.com/koxudaxi/heki) — static checker for Python, written in Rust. It follows calls across files to find side effects and checks the architecture rules you declare. Runs in datamodel-code-generator's CI
-- [`satyrn-agent`](https://github.com/satyrn-ai/satyrn-agent) — coding agent from the Satyrn AI community that runs open models locally. I help maintain it, working on speculative decoding and Metal support
+- [`satyrn-agent`](https://github.com/satyrn-ai/satyrn-agent) — coding agent from the Satyrn AI community that runs open models locally. I help maintain it, working on the Python package, CLI, and tests
 
 ## 🐍 PEP 750 Co-author
 Co-author of **[PEP 750 – Template Strings (t-strings)](https://peps.python.org/pep-0750/)**.
