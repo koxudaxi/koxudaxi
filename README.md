@@ -10,6 +10,10 @@ Contact: [koxudaxi.dev](https://koxudaxi.dev) · [koxudaxi@gmail.com](mailto:kox
 - Also documented for AI coding agents: [llms.txt](https://datamodel-code-generator.koxudaxi.dev/llms.txt) and a [coding-agent skill](https://github.com/datamodel-code-generator/datamodel-code-generator/blob/main/docs/coding-agent-skill.md)
 - Used by [openai/codex](https://github.com/openai/codex/blob/205d37a20f742b0bf8e191622bd07c43f567ea49/sdk/python/scripts/update_sdk_artifacts.py#L558-L590) (Codex SDK), [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk/blob/c9356a2a8fb805ac2202e44c05371cf005edc923/scripts/gen_surface_types.py), [apache/airflow](https://github.com/apache/airflow/blob/f1ac27af8b53e7d3ca7ff710c4f4413599bd1535/airflow-ctl/pyproject.toml#L148-L172), and [more](https://github.com/datamodel-code-generator/datamodel-code-generator#-projects-that-use-datamodel-code-generator)
 
+## 🔭 Currently Building
+- [`heki`](https://github.com/koxudaxi/heki) — static checker for Python, written in Rust. It follows calls across files to find side effects and checks the architecture rules you declare. Runs in datamodel-code-generator's CI
+- [`satyrn-agent`](https://github.com/satyrn-ai/satyrn-agent) — coding agent from the Satyrn AI community that runs open models locally. I help maintain it, working on speculative decoding and Metal support
+
 ## 🐍 PEP 750 Co-author
 Co-author of **[PEP 750 – Template Strings (t-strings)](https://peps.python.org/pep-0750/)**.
 t-strings shipped with **Python 3.14**.
@@ -23,7 +27,7 @@ t-strings shipped with **Python 3.14**.
 - _Past:_ "Enhancing Decorators with Type Annotations" ([PyCon US 2024](https://us.pycon.org/2024/schedule/presentation/42/) · [EuroPython 2024](https://ep2024.europython.eu/session/enhancing-decorators-with-type-annotations-techniques-and-best-practices/))
 
 ## 🧰 Other OSS
-- [`fastapi-code-generator`](https://github.com/koxudaxi/fastapi-code-generator) — FastAPI server scaffold from an OpenAPI spec
+- [`fastapi-code-generator`](https://github.com/koxudaxi/fastapi-code-generator) — FastAPI server scaffold from an OpenAPI spec (archived, superseded by datamodel-code-generator)
 - [`pydantic-pycharm-plugin`](https://github.com/koxudaxi/pydantic-pycharm-plugin) — featured on the JetBrains PyCharm Blog
 - [`poetry-pycharm-plugin`](https://github.com/koxudaxi/poetry-pycharm-plugin) — bundled with PyCharm since 2021.3
 - [`ruff-pycharm-plugin`](https://github.com/koxudaxi/ruff-pycharm-plugin) — first-class Ruff workflow in PyCharm
