@@ -1,6 +1,6 @@
 # Koudai Aono — Python · Developer Tools · OSS
 
-I'm exploring new opportunities (a full-time role, bringing datamodel-code-generator in-house with me, or collaboration), especially in developer tools and production-quality OSS.
+I'm looking for a full-time role building developer tools, such as code generation, static analysis, language tooling, SDKs, or AI coding tools. The tools don't have to be for Python.
 Contact: [koxudaxi.dev](https://koxudaxi.dev) · [koxudaxi@gmail.com](mailto:koxudaxi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/koxudaxi/)
 
 ## 🛠️ [datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator) [![PyPI downloads](https://img.shields.io/pypi/dm/datamodel-code-generator?label=PyPI%20downloads)](https://pypistats.org/packages/datamodel-code-generator)
